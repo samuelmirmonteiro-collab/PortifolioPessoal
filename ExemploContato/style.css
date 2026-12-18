@@ -1,0 +1,49 @@
+.contato-box{
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #1e293b;
+    border-radius: 8px;
+}
+
+.contato-box input,
+.contato-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    background-color: #0f172a;
+    color: #f9fafc;
+    border: 1px solid #334155;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.contato-box button{
+    width: 100%;
+    padding: 12px;
+    background-color: #22c55e;
+    color: #0f172a;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+.contato-box button:houver{
+    background-color: #22c55e;
+    color: #0f172a;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transform: translateY(-5);
+}
+
+.titulo{
+    /*Estilizar*/
+    color: aliceblue;
+}
+
+.frase{
+    color: aliceblue;
+}

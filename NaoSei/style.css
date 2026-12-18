@@ -1,0 +1,11 @@
+.carousel-item{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  /* ou de forma abreviada: margin: 0 auto; */
+  width: 25%; /* ajuste a largura conforme necessário */
+}
+
+.card-skill{
+    transition: transform 0.3s ease, box-shadow 0.3s ease
+}

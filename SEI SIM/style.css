@@ -1,0 +1,98 @@
+/*:root {
+    --cor-fundo: rgb(255, 0, 0);
+    --cor-texto: rgb(253, 23, 23);
+    
+    */
+* {
+     border: 1px solid red;
+}
+body {
+    font-family: sans-serif;
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    border: 0;
+    padding: 0;
+    /*background-image: url('https://i.pinimg.com/736x/8e/55/42/8e55429ed90c0d7a9b93411873f8db64.jpg');*/
+    background-position:center center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+     /*   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color:rgb(3, 3, 0);
+        background-image:-webkit-image-set("https://i.pinimg.com/736x/49/fc/16/49fc1619e08a9e70f5e222ae15232c7d.jpg"); */
+    }
+
+    
+
+
+.barra-navegacao{
+        background-color: #1e2931;
+        padding: 15px;
+        color: white;
+        /* ---Coloca-Os-Itens-Em-Linha---> */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+.barra-navegacao h2{
+    margin: 0;
+
+}
+.grupo-botoes{
+    color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+.botao{
+    background-color: rgb(250, 112, 250);
+    padding: 10px 20px;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.caixa-isolada{
+    background-color: darkblue;
+    color: white;
+    width: 200px;
+
+    padding: 400px;
+    margin: 400px;
+}
+
+.layout{
+    display:grid;
+    grid-template-columns: 250px 1fr;
+    gap: 20px;
+    padding: 20px;
+    height: 70vh;
+}
+
+.menu-lateral{
+    background-color: purple;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.conteudo{
+    background-color: red;
+    color: black;
+    padding: 20px;
+    border-radius: 8px;
+
+}
+
+
+    
+
+#sobre{
+    padding: 5rem 5%;
+    text-align: center;
+    color:chocolate;
+
+}
